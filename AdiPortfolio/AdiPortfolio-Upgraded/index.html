@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Bhandare | Full Stack .NET Developer (BFSI)</title>
+  <meta
+    name="description"
+    content="Portfolio of Aditya Bhandare, a Full Stack .NET Developer with 2+ years of BFSI experience specializing in C#, .NET 8, ASP.NET Core Web API, Angular, SQL Server, IBM MQ, and Grafana/Prometheus."
+  />
+  <meta name="author" content="Aditya Bhandare" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Aditya Bhandare | Full Stack .NET Developer" />
+  <meta
+    property="og:description"
+    content="2+ years building mission-critical BFSI and regulatory reporting systems (RBI OTCR, CCIL) with .NET 8, ASP.NET Core, Angular, and SQL Server."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://adiemirates.github.io/AdiPortfolio/" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Aditya Bhandare Home">
+        <span class="brand-dot"></span>
+        <span>aditya<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Work</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle dark or light theme"
+          title="Toggle theme"
+        >
+          <span class="theme-icon" id="theme-icon">☀️</span>
+        </button>
+        <button
+          id="menu-toggle"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            Open to .NET &amp; Full Stack Roles &bull; Mumbai, India
+          </div>
+          <h1>
+            Hi, I'm <span class="gradient-text">Aditya Bhandare</span>
+          </h1>
+          <p class="hero-role">
+            Full Stack .NET Developer &bull; BFSI &amp; Regulatory Reporting
+          </p>
+          <p class="hero-summary">
+            I engineer resilient, high-availability enterprise applications using
+            <strong>C#, .NET 8, ASP.NET Core Web API, Angular, and SQL Server</strong>.
+            Currently at <strong>Tata Consultancy Services (TCS)</strong> supporting
+            mission-critical RBI OTCR &amp; CCIL derivatives reporting.
+          </p>
+
+          <div class="cta-group">
+            <a
+              href="PDF/Aditya_Bhandare-Resume.pdf"
+              class="btn btn-primary"
+              download
+            >
+              Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>2+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="metric">
+              <strong>50+</strong>
+              <span>Prod Incidents Solved</span>
+            </div>
+            <div class="metric">
+              <strong>8.68</strong>
+              <span>B.E. CGPI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <img
+              src="images/Profilephoto.png"
+              alt="Aditya Bhandare - Full Stack .NET Developer"
+              class="profile-img"
+              width="320"
+              height="320"
+              loading="eager"
+            />
+            <div class="code-snippet" aria-hidden="true">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="filename">DeveloperProfile.cs</span>
+              </div>
+              <pre><code><span class="kw">var</span> dev = <span class="kw">new</span> <span class="type">Engineer</span> {
+  Name = <span class="str">"Aditya Bhandare"</span>,
+  Stack = [<span class="str">".NET 8"</span>, <span class="str">"Angular"</span>, <span class="str">"SQL"</span>],
+  Domain = <span class="str">"BFSI / RBI OTCR"</span>,
+  Focus = <span class="str">"APIs, IBM MQ &amp; RCA"</span>
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">About Me</span>
+          <h2>Building reliable financial software at scale</h2>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              I am a Full Stack .NET Developer with over 2 years of experience in the
+              <strong>BFSI sector</strong>, developing and maintaining mission-critical
+              web applications and APIs for regulatory reporting systems
+              (<strong>RBI OTCR</strong> and <strong>CCIL derivatives reporting</strong>).
+            </p>
+            <p>
+              My day-to-day work spans backend architecture in <strong>C# and .NET 8</strong>,
+              modern frontend interfaces in <strong>Angular</strong>, database optimization
+              in <strong>SQL Server</strong>, and reliable message-based integration via
+              <strong>IBM MQ</strong>. Beyond feature delivery, I handle production support,
+              root cause analysis (RCA), Windows Server/IIS deployments, and real-time
+              observability with <strong>Grafana and Prometheus</strong>.
+            </p>
+          </div>
+
+          <div class="highlights-grid">
+            <div class="highlight-card">
+              <h3>API &amp; Backend Engineering</h3>
+              <p>ASP.NET Core Web APIs (.NET 8), C#, LINQ, OOPS, and .NET Framework 4.8 modernization.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Data &amp; Messaging</h3>
+              <p>SQL Server, T-SQL, stored procedures, query optimization, SSIS, and IBM MQ integrations.</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Observability &amp; Support</h3>
+              <p>Grafana &amp; Prometheus dashboards, IIS releases, and permanent RCA fixes (50+ incidents).</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Mentorship &amp; Quality</h3>
+              <p>Code reviews, Agile/Scrum delivery, and mentoring junior .NET developers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Technical Skills</span>
+          <h2>Core stack &amp; engineering toolkit</h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <h3>Backend &amp; Frameworks</h3>
+            <div class="tags">
+              <span>C#</span><span>.NET 8</span><span>.NET Core</span>
+              <span>.NET Framework 4.8</span><span>ASP.NET Core Web API</span>
+              <span>ASP.NET MVC</span><span>LINQ</span><span>OOPS</span>
+              <span>Python</span><span>Java</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <div class="tags">
+              <span>Angular</span><span>TypeScript</span><span>JavaScript</span>
+              <span>HTML5</span><span>CSS3</span><span>Responsive UI</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Databases</h3>
+            <div class="tags">
+              <span>SQL Server</span><span>Oracle SQL</span><span>PostgreSQL</span>
+              <span>T-SQL</span><span>Stored Procedures</span>
+              <span>Query Optimization</span><span>SSIS</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Integration &amp; APIs</h3>
+            <div class="tags">
+              <span>REST APIs</span><span>JSON</span><span>IBM MQ</span>
+              <span>Message-Based Integration</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Monitoring &amp; Hosting</h3>
+            <div class="tags">
+              <span>Grafana</span><span>Prometheus</span><span>IIS</span>
+              <span>Windows Server</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Tools &amp; AI Workflow</h3>
+            <div class="tags">
+              <span>Git</span><span>Visual Studio 2022</span><span>VS Code</span>
+              <span>Agile / Scrum</span><span>RCA</span><span>Code Reviews</span>
+              <span>Claude</span><span>Gemini</span><span>ChatGPT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Experience</span>
+          <h2>Professional journey</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="date">Aug 2024 – Present</span>
+                <span class="location">Mumbai, India</span>
+              </div>
+              <h3>.NET Full Stack Developer (System Engineer)</h3>
+              <p class="company">Tata Consultancy Services (TCS)</p>
+              <ul class="impact-list">
+                <li>Developed and maintained a mission-critical ASP.NET application for <strong>OTCR trade reporting to the Reserve Bank of India (RBI)</strong>, ensuring high-availability, secure regulatory submissions.</li>
+                <li>Contributed to the full-stack revamp of a legacy application to <strong>Angular, .NET 8, and SQL Server</strong>, collaborating with DBAs and business analysts to deliver responsive UIs and Web APIs.</li>
+                <li>Built and enhanced <strong>REST APIs in C# (.NET Core / .NET 8)</strong> for trade validation, integrating with downstream repositories via <strong>IBM MQ</strong> for reliable message-based exchange.</li>
+                <li>Resolved <strong>50+ production incidents</strong> through root cause analysis (RCA) and permanent fixes, reducing recurring failures and improving system stability.</li>
+                <li>Developed <strong>.NET 8 console applications</strong> for automated background data operations, cutting manual effort on recurring workflows.</li>
+                <li>Created <strong>Grafana and Prometheus</strong> dashboards for real-time application and infrastructure health monitoring, accelerating issue detection.</li>
+                <li>Executed production deployments and client change requests on <strong>Windows Server / IIS</strong> with minimal downtime.</li>
+                <li>Mentored <strong>2 junior .NET developers</strong> through code reviews and hands-on guidance, earning recognition from the client and team lead.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="date">Jun 2023 – Jul 2023</span>
+                <span class="location">Mumbai, India</span>
+              </div>
+              <h3>Summer Engineering Intern</h3>
+              <p class="company">Bhabha Atomic Research Centre (BARC)</p>
+              <ul class="impact-list">
+                <li>Analyzed accelerator magnet measurement data using Excel (PivotTables, advanced formulas) and built visual dashboards to support engineering assessments.</li>
+              </ul>
+              <a
+                href="PDF/Barc internship.pdf"
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Internship Certificate &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Key Systems Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Selected Work &amp; Systems</span>
+          <h2>Enterprise solutions I've contributed to</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="backend" type="button">.NET &amp; Backend</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full Stack</button>
+          <button class="filter-btn" data-filter="monitoring" type="button">Data &amp; Monitoring</button>
+        </div>
+
+        <div class="projects-grid reveal" id="projects-grid">
+          <article class="project-card" data-category="fullstack">
+            <div class="project-badge">Enterprise &bull; BFSI</div>
+            <h3>RBI OTCR Regulatory Reporting Platform</h3>
+            <p>
+              Mission-critical trade reporting application supporting high-availability,
+              validated regulatory submissions to the Reserve Bank of India (RBI).
+            </p>
+            <div class="tags">
+              <span>ASP.NET</span><span>.NET 8</span><span>Angular</span><span>SQL Server</span>
+            </div>
+            <p class="project-note">Proprietary TCS client system &bull; Production deployment on IIS</p>
+          </article>
+
+          <article class="project-card" data-category="backend">
+            <div class="project-badge">Integration &bull; APIs</div>
+            <h3>Trade Validation API &amp; IBM MQ Pipeline</h3>
+            <p>
+              REST APIs in C# (.NET Core / .NET 8) validating trade data and integrating
+              with downstream repositories through IBM MQ message-based exchange.
+            </p>
+            <div class="tags">
+              <span>C#</span><span>REST API</span><span>.NET 8</span><span>IBM MQ</span>
+            </div>
+            <p class="project-note">Proprietary BFSI architecture &bull; CCIL derivatives context</p>
+          </article>
+
+          <article class="project-card" data-category="monitoring">
+            <div class="project-badge">Observability</div>
+            <h3>Grafana &amp; Prometheus Health Dashboards</h3>
+            <p>
+              Real-time monitoring dashboards tracking application health and Windows Server
+              infrastructure metrics to speed up RCA and troubleshooting.
+            </p>
+            <div class="tags">
+              <span>Grafana</span><span>Prometheus</span><span>Windows Server</span><span>IIS</span>
+            </div>
+            <p class="project-note">Used in active BFSI production support</p>
+          </article>
+
+          <article class="project-card" data-category="backend">
+            <div class="project-badge">Automation</div>
+            <h3>.NET 8 Background Data Operations Suite</h3>
+            <p>
+              Console applications built on .NET 8 to automate recurring data processing
+              and validation tasks, reducing manual operational overhead.
+            </p>
+            <div class="tags">
+              <span>.NET 8</span><span>C#</span><span>T-SQL</span><span>Automation</span>
+            </div>
+            <p class="project-note">Internal operational tooling</p>
+          </article>
+
+          <article class="project-card" data-category="monitoring">
+            <div class="project-badge">Research &bull; Data</div>
+            <h3>BARC Accelerator Magnet Analysis Dashboard</h3>
+            <p>
+              Visual Excel dashboards built using PivotTables and advanced formulas to
+              evaluate accelerator magnet measurement datasets.
+            </p>
+            <div class="tags">
+              <span>Excel</span><span>PivotTables</span><span>Data Analysis</span>
+            </div>
+            <a
+              href="PDF/Barc internship.pdf"
+              class="text-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Report / Certificate &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Education &amp; Credentials</span>
+          <h2>Academic foundation &amp; certifications</h2>
+        </div>
+
+        <div class="edu-grid reveal">
+          <article class="edu-card">
+            <span class="eyebrow">Education</span>
+            <h3>B.E. in Electronics &amp; Telecommunications</h3>
+            <p class="company">MCT Rajiv Gandhi Institute of Technology, Mumbai</p>
+            <p class="edu-meta">July 2020 – April 2024 &bull; <strong>CGPI: 8.68</strong></p>
+          </article>
+
+          <article class="edu-card">
+            <span class="eyebrow">Achievements &amp; Certifications</span>
+            <ul class="cert-list">
+              <li><strong>Star of the Month Award</strong> &mdash; Tata Consultancy Services (TCS)</li>
+              <li><strong>Claude Certified Developer &ndash; Foundations</strong></li>
+              <li><strong>Microsoft Certified:</strong> Power BI Data Analyst Associate (PL-300)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid reveal">
+        <div class="contact-info">
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Let's build something reliable together</h2>
+          <p>
+            I'm actively exploring <strong>Full Stack .NET / Backend Developer</strong>
+            opportunities in Mumbai with product companies, fintech firms, and enterprise teams.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:adityabhandare19@gmail.com" class="contact-pill">
+              📧 adityabhandare19@gmail.com
+            </a>
+            <a
+            href="https://www.linkedin.com/in/adityabhandare19"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-pill"
+            aria-label="LinkedIn: linkedin.com/in/adityabhandare19"
+          >
+            <svg
+              class="linkedin-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19ZM8.34 17.34V10.67H6.12V17.34H8.34ZM7.23 9.76C8 9.76 8.48 9.25 8.48 8.61C8.47 7.96 8 7.46 7.25 7.46C6.5 7.46 6 7.96 6 8.61C6 9.25 6.48 9.76 7.22 9.76H7.23ZM18 17.34V13.59C18 11.58 16.93 10.65 15.5 10.65C14.35 10.65 13.83 11.28 13.54 11.73V10.67H11.32C11.35 11.27 11.32 17.34 11.32 17.34H13.54V13.62C13.54 13.42 13.56 13.22 13.61 13.08C13.76 12.71 14.1 12.33 14.67 12.33C15.41 12.33 15.78 12.89 15.78 13.72V17.34H18Z"
+                />
+              </svg>
+              <span>linkedin.com/in/adityabhandare19</span>
+            </a>
+            <a
+              href="https://github.com/adiemirates"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-pill"
+            >
+              ⌘ github.com/adiemirates
+            </a>
+            <a
+              href="PDF/Aditya_Bhandare-Resume.pdf"
+              class="contact-pill"
+              download
+            >
+              📄 Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send a message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Hi Aditya, I'd like to discuss a .NET Developer opportunity..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send via Email</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">@Copyright 2026</span> Aditya Bhandare</p>
+      <a href="#hero" class="text-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
