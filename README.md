@@ -23,13 +23,15 @@ A modern, responsive, and high-performance developer portfolio website built for
 ## 📁 Project Structure
 
 ```text
-AdiPortfolio/
+./
 ├── index.html                  # Main HTML structure
 ├── styles.css                  # Design tokens, dark/light theme & layout
 ├── script.js                   # Theme toggle, filtering, scroll reveal & form logic
 ├── README.md                   # Project documentation
 ├── images/
-│   └── Profilephoto.jpeg       # Keep your existing images folder here
+│   ├── Profilephoto.png
+│   ├── Profilephoto_old.png
+│   └── hero-banner.png
 └── PDF/
     ├── Aditya_Bhandare-Resume.pdf
     └── Barc internship.pdf
