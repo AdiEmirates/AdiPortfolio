@@ -28,16 +28,12 @@ A modern, responsive, and high-performance developer portfolio website built for
 ├── styles.css                  # Design tokens, dark/light theme & layout
 ├── script.js                   # Theme toggle, filtering, scroll reveal & form logic
 ├── README.md                   # Project documentation
+├── Aditya_Bhandare_Resume.pdf  # Downloadable resume
 ├── images/
 │   ├── Profilephoto.png
 │   ├── Profilephoto_old.png
 │   └── hero-banner.png
-└── PDF/
-    ├── Aditya_Bhandare-Resume.pdf
-    └── Barc internship.pdf
 ```
-
-> **Note:** Make sure to copy your existing `images/` and `PDF/` folders into this directory before running locally or pushing to GitHub Pages.
 
 ## 🚀 Running Locally in VS Code
 
